@@ -1,5 +1,5 @@
-// delivery.js - calculates the delivery fee for an order and prints it in one sentence.
-// Rules: delivery is free for members or for orders of 50 GEL or more; otherwise it costs 3 GEL plus 0.5 GEL per km.
+// delivery.js - ითვლის შეკვეთის მიტანის საფასურს და ერთ წინადადებად ბეჭდავს შედეგს.
+// წესები: მიტანა უფასოა წევრებისთვის ან 50 ლარის და მეტი შეკვეთისთვის; სხვა შემთხვევაში ღირს 3 ლარი პლუს 0.5 ლარი ყოველ კილომეტრზე.
 
 // data
 const orderTotal = 42;
